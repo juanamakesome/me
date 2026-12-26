@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juan Guy — Software Developer &amp; Systems Builder</title>
+  <meta name="description" content="Juan Guy — software developer and systems builder working on full-stack web applications, local AI tooling, operational data pipelines, and reliable Linux infrastructure.">
+  <meta name="theme-color" content="#0a0d0b">
+  <meta property="og:title" content="Juan Guy — Software Developer &amp; Systems Builder">
+  <meta property="og:description" content="Practical software for messy operational workflows: full-stack apps, AI tooling, data pipelines, and self-hosted Linux systems.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juanamakesome.github.io/me/">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="#top" aria-label="Juan Guy — Home">
+        <img class="brand-mark" src="./logo.svg" alt="" width="44" height="33" aria-hidden="true">
+        <span class="brand-name">Juan Guy</span>
+      </a>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
+        <a href="#work">Selected Work</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#approach">Approach</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+          <path d="M2.5 5H15.5M2.5 9H15.5M2.5 13H15.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <div class="container">
+        <p class="hero-eyebrow reveal">Software Developer &amp; Systems Builder</p>
+        <h1 class="hero-title reveal" id="hero-heading">
+          Practical software for messy operational workflows.
+        </h1>
+        <p class="hero-lead reveal">
+          I design and build full-stack web applications, AI-assisted tools, automated data pipelines, and dependable Linux infrastructure—turning fragmented manual processes into maintainable systems.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="#contact" id="hero-contact-cta">Get in touch</a>
+          <a class="btn btn-secondary" href="https://github.com/juanamakesome" target="_blank" rel="noopener noreferrer" id="hero-github-cta">
+            <span>GitHub</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="hero-meta reveal">
+          <div>
+            <div class="meta-label">Primary Focus</div>
+            <div class="meta-value">Full-Stack Apps, AI Systems &amp; Data Pipelines</div>
+          </div>
+          <div>
+            <div class="meta-label">Core Stack</div>
+            <div class="meta-value">Python · TypeScript · PostgreSQL · Linux</div>
+          </div>
+          <div>
+            <div class="meta-label">Environment</div>
+            <div class="meta-value">Self-Hosted Linux · Local-First AI</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / Selected Work -->
+    <section class="section" id="work" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-index"><span>01</span> / Selected Work</p>
+            <h2 class="section-title" id="work-heading">Systems built for real workflows.</h2>
+          </div>
+          <p class="section-lead">
+            A cross-section of web applications, internal automation tools, and infrastructure work. Expand any project for architecture notes.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 01 -->
+          <article class="project-card reveal" id="project-ai-chat">
+            <div class="project-top">
+              <span class="project-category"><strong>01</strong> · AI Platform</span>
+              <a
+                class="project-link"
+                href="https://github.com/juanamakesome/micromountain-chat"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>GitHub</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <h3 class="project-title">MicroMountain Chat</h3>
+            <p class="project-summary">
+              Lean, local-first AI chat console built with FastAPI, SQLite WAL, and Next.js for self-hosted OpenAI-compatible inference engines—featuring automatic seat failover, SSE token streaming, context budgeting, and guest hardware guardrails.
+            </p>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>FastAPI</li>
+              <li>Next.js</li>
+              <li>TypeScript</li>
+              <li>SQLite WAL</li>
+              <li>Local Inference</li>
+            </ul>
+
+            <button
+              class="project-toggle"
+              type="button"
+              id="toggle-project-1"
+              aria-expanded="false"
+              aria-controls="details-project-1"
+            >
+              <span>Architecture &amp; notes</span>
+              <span class="project-toggle-icon" aria-hidden="true">+</span>
+            </button>
+
+            <div class="project-details" id="details-project-1">
+              <div class="project-details-inner">
+                <div class="project-details-content">
+                  <svg class="arch-diagram" viewBox="0 0 460 76" role="img" aria-label="Architecture flow: Next.js UI to FastAPI Core to Seat Failover to Local GPUs">
+                    <rect x="6" y="18" width="96" height="40" rx="6" fill="#121814" stroke="#25352a"/>
+                    <text x="54" y="42" text-anchor="middle" fill="#e8eee9" font-family="IBM Plex Mono, monospace" font-size="10">Next.js UI</text>
+
+                    <line x1="102" y1="38" x2="124" y2="38" stroke="#3ecf72" stroke-width="1.3"/>
+                    <polygon points="124,34 131,38 124,42" fill="#3ecf72"/>
+
+                    <rect x="131" y="18" width="102" height="40" rx="6" fill="#121814" stroke="#25352a"/>
+                    <text x="182" y="42" text-anchor="middle" fill="#e8eee9" font-family="IBM Plex Mono, monospace" font-size="10">FastAPI Core</text>
+
+                    <line x1="233" y1="38" x2="255" y2="38" stroke="#3ecf72" stroke-width="1.3"/>
+                    <polygon points="255,34 262,38 255,42" fill="#3ecf72"/>
+
+                    <rect x="262" y="18" width="94" height="40" rx="6" fill="#121814" stroke="#25352a"/>
+                    <text x="309" y="42" text-anchor="middle" fill="#e8eee9" font-family="IBM Plex Mono, monospace" font-size="10">Failover</text>
+
+                    <line x1="356" y1="38" x2="376" y2="38" stroke="#3ecf72" stroke-width="1.3"/>
+                    <polygon points="376,34 383,38 376,42" fill="#3ecf72"/>
+
+                    <rect x="383" y="18" width="71" height="40" rx="6" fill="#121814" stroke="#3ecf72" stroke-opacity="0.45"/>
+                    <text x="418" y="42" text-anchor="middle" fill="#3ecf72" font-family="IBM Plex Mono, monospace" font-size="10">Local AI</text>
+                  </svg>
+                  <dl class="detail-list">
+                    <div class="detail-row">
+                      <dt>Problem</dt>
+                      <dd>Hosted chat wrappers and heavy multi-service stacks get in the way when sharing private GPU inference—wasting resources, exposing admin endpoints, or breaking sessions when engines swap.</dd>
+                    </div>
+                    <div class="detail-row">
+                      <dt>Approach</dt>
+                      <dd>Built a self-contained two-container console with admin-managed shared engines, primary-to-rollback failover, token-budgeted context windows, and per-account rate and concurrency guardrails.</dd>
+                    </div>
+                  </dl>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02 -->
+          <article class="project-card reveal" id="project-header-hunter">
+            <div class="project-top">
+              <span class="project-category"><strong>02</strong> · Data Pipeline</span>
+            </div>
+            <h3 class="project-title">Header Hunter</h3>
+            <p class="project-summary">
+              Automated retail ordering and inventory reconciliation pipeline that normalizes POS exports, wholesale catalogues, and supplier availability sheets into consolidated multi-location purchase and transfer orders.
+            </p>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>Python</li>
+              <li>Pandas</li>
+              <li>OpenPyXL</li>
+              <li>ETL Pipelines</li>
+              <li>Reconciliation</li>
+            </ul>
+
+            <button
+              class="project-toggle"
+              type="button"
+              id="toggle-project-2"
+              aria-expanded="false"
+              aria-controls="details-project-2"
+            >
+              <span>Architecture &amp; notes</span>
+              <span class="project-toggle-icon" aria-hidden="true">+</span>
+            </button>
+
+            <div class="project-details" id="details-project-2">
+              <div class="project-details-inner">
+                <div class="project-details-content">
+                  <svg class="arch-diagram" viewBox="0 0 460 76" role="img" aria-label="Architecture flow: POS and Supplier Files to Schema Normalization to Allocation Rules to Consolidated Orders">
+                    <rect x="6" y="18" width="96" height="40" rx="6" fill="#121814" stroke="#25352a"/>
+                    <text x="54" y="42" text-anchor="middle" fill="#e8eee9" font-family="IBM Plex Mono, monospace" font-size="10">Raw Exports</text>
+
+                    <line x1="102" y1="38" x2="124" y2="38" stroke="#3ecf72" stroke-width="1.3"/>
+                    <polygon points="124,34 131,38 124,42" fill="#3ecf72"/>
+
+                    <rect x="131" y="18" width="102" height="40" rx="6" fill="#121814" stroke="#25352a"/>
+                    <text x="182" y="42" text-anchor="middle" fill="#e8eee9" font-family="IBM Plex Mono, monospace" font-size="10">Normalizer</text>
+
+                    <line x1="233" y1="38" x2="255" y2="38" stroke="#3ecf72" stroke-width="1.3"/>
+                    <polygon points="255,34 262,38 255,42" fill="#3ecf72"/>
+
+                    <rect x="262" y="18" width="94" height="40" rx="6" fill="#121814" stroke="#25352a"/>
+                    <text x="309" y="42" text-anchor="middle" fill="#e8eee9" font-family="IBM Plex Mono, monospace" font-size="10">Order Logic</text>
+
+                    <line x1="356" y1="38" x2="376" y2="38" stroke="#3ecf72" stroke-width="1.3"/>
+                    <polygon points="376,34 383,38 376,42" fill="#3ecf72"/>
+
+                    <rect x="383" y="18" width="71" height="40" rx="6" fill="#121814" stroke="#3ecf72" stroke-opacity="0.45"/>
+                    <text x="418" y="42" text-anchor="middle" fill="#3ecf72" font-family="IBM Plex Mono, monospace" font-size="10">PO / Xfer</text>
+                  </svg>
+                  <dl class="detail-list">
+                    <div class="detail-row">
+                      <dt>Problem</dt>
+                      <dd>Regulated retail ordering involves inconsistent spreadsheet headers, changing supplier availability, and manual stock balancing across locations.</dd>
+                    </div>
+                    <div class="detail-row">
+                      <dt>Approach</dt>
+                      <dd>Created deterministic header detection, SKU matching, and multi-location transfer calculation so weekly ordering cycles run reliably with minimal manual cleanup.</dd>
+                    </div>
+                  </dl>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03 -->
+          <article class="project-card reveal" id="project-plumbob-lineage">
+            <div class="project-top">
+              <span class="project-category"><strong>03</strong> · Web Application</span>
+            </div>
+            <h3 class="project-title">Plumbob Lineage</h3>
+            <p class="project-summary">
+              Interactive genealogy and household tracking web app for simulated character saves, supporting automated save parsing, timeline views, family-tree mapping, and privacy-scoped sharing.
+            </p>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>Flask</li>
+              <li>React</li>
+              <li>PostgreSQL</li>
+              <li>Redis / RQ</li>
+              <li>Graph Data</li>
+            </ul>
+
+            <button
+              class="project-toggle"
+              type="button"
+              id="toggle-project-3"
+              aria-expanded="false"
+              aria-controls="details-project-3"
+            >
+              <span>Architecture &amp; notes</span>
+              <span class="project-toggle-icon" aria-hidden="true">+</span>
+            </button>
+
+            <div class="project-details" id="details-project-3">
+              <div class="project-details-inner">
+                <div class="project-details-content">
+                  <svg class="arch-diagram" viewBox="0 0 460 76" role="img" aria-label="Architecture flow: Save Upload to Async RQ Worker to PostgreSQL Graph to Scoped Share View">
+                    <rect x="6" y="18" width="96" height="40" rx="6" fill="#121814" stroke="#25352a"/>
+                    <text x="54" y="42" text-anchor="middle" fill="#e8eee9" font-family="IBM Plex Mono, monospace" font-size="10">Save Import</text>
+
+                    <line x1="102" y1="38" x2="124" y2="38" stroke="#3ecf72" stroke-width="1.3"/>
+                    <polygon points="124,34 131,38 124,42" fill="#3ecf72"/>
+
+                    <rect x="131" y="18" width="102" height="40" rx="6" fill="#121814" stroke="#25352a"/>
+                    <text x="182" y="42" text-anchor="middle" fill="#e8eee9" font-family="IBM Plex Mono, monospace" font-size="10">RQ Workers</text>
+
+                    <line x1="233" y1="38" x2="255" y2="38" stroke="#3ecf72" stroke-width="1.3"/>
+                    <polygon points="255,34 262,38 255,42" fill="#3ecf72"/>
+
+                    <rect x="262" y="18" width="94" height="40" rx="6" fill="#121814" stroke="#25352a"/>
+                    <text x="309" y="42" text-anchor="middle" fill="#e8eee9" font-family="IBM Plex Mono, monospace" font-size="10">PostgreSQL</text>
+
+                    <line x1="356" y1="38" x2="376" y2="38" stroke="#3ecf72" stroke-width="1.3"/>
+                    <polygon points="376,34 383,38 376,42" fill="#3ecf72"/>
+
+                    <rect x="383" y="18" width="71" height="40" rx="6" fill="#121814" stroke="#3ecf72" stroke-opacity="0.45"/>
+                    <text x="418" y="42" text-anchor="middle" fill="#3ecf72" font-family="IBM Plex Mono, monospace" font-size="10">Tree UI</text>
+                  </svg>
+                  <dl class="detail-list">
+                    <div class="detail-row">
+                      <dt>Problem</dt>
+                      <dd>Tracking multi-generation relationships and media assets manually in spreadsheets or generic diagram tools quickly becomes unwieldy.</dd>
+                    </div>
+                    <div class="detail-row">
+                      <dt>Approach</dt>
+                      <dd>Offloaded file parsing and import summaries to background worker queues, backed by normalized relational storage and explicit per-tree visibility controls.</dd>
+                    </div>
+                  </dl>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 04 -->
+          <article class="project-card reveal" id="project-infrastructure">
+            <div class="project-top">
+              <span class="project-category"><strong>04</strong> · Infrastructure</span>
+            </div>
+            <h3 class="project-title">Private Cloud &amp; Local AI Lab</h3>
+            <p class="project-summary">
+              Self-hosted Linux environment designed for running containerized web applications, automated backups, isolated internal networking, and private OpenAI-compatible model inference.
+            </p>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>Linux</li>
+              <li>Docker</li>
+              <li>Reverse Proxy / TLS</li>
+              <li>Virtualization</li>
+              <li>Local Inference</li>
+            </ul>
+
+            <button
+              class="project-toggle"
+              type="button"
+              id="toggle-project-4"
+              aria-expanded="false"
+              aria-controls="details-project-4"
+            >
+              <span>Architecture &amp; notes</span>
+              <span class="project-toggle-icon" aria-hidden="true">+</span>
+            </button>
+
+            <div class="project-details" id="details-project-4">
+              <div class="project-details-inner">
+                <div class="project-details-content">
+                  <svg class="arch-diagram" viewBox="0 0 460 76" role="img" aria-label="Architecture flow: TLS Ingress to Isolated Container Hosts to Automated Backups and Local Inference">
+                    <rect x="6" y="18" width="96" height="40" rx="6" fill="#121814" stroke="#25352a"/>
+                    <text x="54" y="42" text-anchor="middle" fill="#e8eee9" font-family="IBM Plex Mono, monospace" font-size="10">TLS Ingress</text>
+
+                    <line x1="102" y1="38" x2="124" y2="38" stroke="#3ecf72" stroke-width="1.3"/>
+                    <polygon points="124,34 131,38 124,42" fill="#3ecf72"/>
+
+                    <rect x="131" y="18" width="102" height="40" rx="6" fill="#121814" stroke="#25352a"/>
+                    <text x="182" y="42" text-anchor="middle" fill="#e8eee9" font-family="IBM Plex Mono, monospace" font-size="10">Containers</text>
+
+                    <line x1="233" y1="38" x2="255" y2="38" stroke="#3ecf72" stroke-width="1.3"/>
+                    <polygon points="255,34 262,38 255,42" fill="#3ecf72"/>
+
+                    <rect x="262" y="18" width="94" height="40" rx="6" fill="#121814" stroke="#25352a"/>
+                    <text x="309" y="42" text-anchor="middle" fill="#e8eee9" font-family="IBM Plex Mono, monospace" font-size="10">Backups</text>
+
+                    <line x1="356" y1="38" x2="376" y2="38" stroke="#3ecf72" stroke-width="1.3"/>
+                    <polygon points="376,34 383,38 376,42" fill="#3ecf72"/>
+
+                    <rect x="383" y="18" width="71" height="40" rx="6" fill="#121814" stroke="#3ecf72" stroke-opacity="0.45"/>
+                    <text x="418" y="42" text-anchor="middle" fill="#3ecf72" font-family="IBM Plex Mono, monospace" font-size="10">Local AI</text>
+                  </svg>
+                  <dl class="detail-list">
+                    <div class="detail-row">
+                      <dt>Problem</dt>
+                      <dd>Developing and testing data-heavy or AI-backed applications benefits from realistic, reproducible deployment environments without cloud lock-in.</dd>
+                    </div>
+                    <div class="detail-row">
+                      <dt>Approach</dt>
+                      <dd>Standardized on VM-isolated Linux hosts, declarative container deployments, automated TLS termination, and private GPU-backed inference endpoints.</dd>
+                    </div>
+                  </dl>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Capabilities & Stack -->
+    <section class="section" id="capabilities" aria-labelledby="capabilities-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-index"><span>02</span> / Capabilities</p>
+            <h2 class="section-title" id="capabilities-heading">Core stack &amp; tooling.</h2>
+          </div>
+          <p class="section-lead">
+            The technologies I reach for in production—selected for longevity, clarity, and straightforward maintenance.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter capabilities by domain">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true" id="filter-all">All</button>
+          <button class="filter-btn" type="button" data-filter="application" aria-pressed="false" id="filter-application">Application</button>
+          <button class="filter-btn" type="button" data-filter="data-ai" aria-pressed="false" id="filter-data-ai">Data &amp; AI</button>
+          <button class="filter-btn" type="button" data-filter="infrastructure" aria-pressed="false" id="filter-infrastructure">Infrastructure</button>
+        </div>
+
+        <div class="spec-table reveal" id="capabilities-list">
+          <div class="spec-row" data-category="application">
+            <div class="spec-num">01</div>
+            <div class="spec-key">Backend &amp; APIs</div>
+            <div class="spec-val">
+              <div class="spec-tools">Python · FastAPI · Flask · PostgreSQL · SQLite · Redis</div>
+              <p class="spec-desc">Typed REST APIs, background job queues, and relational data modeling. PostgreSQL for shared production apps; SQLite for lean local utilities.</p>
+            </div>
+          </div>
+
+          <div class="spec-row" data-category="application">
+            <div class="spec-num">02</div>
+            <div class="spec-key">Frontend</div>
+            <div class="spec-val">
+              <div class="spec-tools">TypeScript · React · Next.js · HTML5 · Modern CSS</div>
+              <p class="spec-desc">Responsive interfaces built for clarity and predictable state—especially around streaming outputs, tabular workflows, and interactive visualizations.</p>
+            </div>
+          </div>
+
+          <div class="spec-row" data-category="data-ai">
+            <div class="spec-num">03</div>
+            <div class="spec-key">AI Tooling</div>
+            <div class="spec-val">
+              <div class="spec-tools">OpenAI-compatible APIs · Local LLM inference · Tool routing</div>
+              <p class="spec-desc">Practical model integration with provider abstraction, streaming UX, structured outputs, and human-in-the-loop approval patterns.</p>
+            </div>
+          </div>
+
+          <div class="spec-row" data-category="data-ai">
+            <div class="spec-num">04</div>
+            <div class="spec-key">Data &amp; Automation</div>
+            <div class="spec-val">
+              <div class="spec-tools">Pandas · OpenPyXL · CSV / XLSX ingestion · ETL scripts</div>
+              <p class="spec-desc">Turning inconsistent operational exports, catalogues, and inventory reports into deterministic, auditable workflows.</p>
+            </div>
+          </div>
+
+          <div class="spec-row" data-category="infrastructure">
+            <div class="spec-num">05</div>
+            <div class="spec-key">Infrastructure</div>
+            <div class="spec-val">
+              <div class="spec-tools">Linux · Docker · Virtualization · Reverse Proxies · Automated TLS</div>
+              <p class="spec-desc">Containerized deployments, VM isolation, least-privilege service networking, and routine backup verification.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Approach & Background -->
+    <section class="section" id="approach" aria-labelledby="approach-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-index"><span>03</span> / Approach</p>
+            <h2 class="section-title" id="approach-heading">Built from the operational side.</h2>
+          </div>
+          <p class="section-lead">
+            Bridging day-to-day business operations with custom engineering so software fits how teams actually work.
+          </p>
+        </div>
+
+        <div class="approach-grid reveal">
+          <div class="approach-narrative">
+            <p>
+              Alongside software development, I have hands-on experience managing <strong>multi-location retail ordering, inventory reconciliation, and vendor data workflows</strong> in a regulated environment.
+            </p>
+            <p>
+              Working directly inside those bottlenecks shaped how I write software: off-the-shelf tools rarely handle real-world exceptions cleanly, and fragile scripts create more work than they save. I focus on building <strong>quiet, reliable systems</strong> with clear data boundaries and minimal friction for the people using them.
+            </p>
+          </div>
+
+          <ul class="principles">
+            <li>
+              <div class="principle-title"><span>01</span> Own the critical path</div>
+              <p class="principle-body">Favor transparent, well-tested dependencies over sprawling frameworks so debugging stays fast months later.</p>
+            </li>
+            <li>
+              <div class="principle-title"><span>02</span> Design for messy inputs</div>
+              <p class="principle-body">Validate early, normalize deterministically, and surface clear errors instead of silently failing on unexpected data.</p>
+            </li>
+            <li>
+              <div class="principle-title"><span>03</span> Keep operations quiet</div>
+              <p class="principle-body">Minimize exposed surface area, separate private infrastructure from public interfaces, and automate routine maintenance.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / Contact -->
+    <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-wrap reveal">
+          <p class="section-index"><span>04</span> / Contact</p>
+          <h2 class="contact-title" id="contact-heading">Have a workflow worth simplifying?</h2>
+          <p class="contact-copy">
+            Open to conversations around full-stack development, internal tooling, AI integration, and operational data systems.
+          </p>
+
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="https://github.com/juanamakesome" target="_blank" rel="noopener noreferrer" id="contact-github-link">
+              <span>github.com/juanamakesome</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/juanamakesome/micromountain-chat" target="_blank" rel="noopener noreferrer" id="contact-chat-link">
+              <span>MicroMountain Chat</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Juan Guy · MicroMountain</div>
+      <div class="footer-links">
+        <a href="#top">Back to top</a>
+        <a href="https://github.com/juanamakesome" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/juanamakesome/micromountain-chat" target="_blank" rel="noopener noreferrer">MicroMountain Chat</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
